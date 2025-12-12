@@ -5,8 +5,8 @@ Steps
 - install react, clean up the starting application
 - [x] install dependencies: react-router-dom, axios, bootstrap, bootstrap-icon
 - [x] create the default layout
-  - [ ] create a component for the header and style it.
-  - [ ] create a component for the footer and style it.
+  - [x] create a component for the header and style it.
+  - [x] create a component for the footer and style it.
 - [x] create the first route with an homepage component
   - [] make an ajax request: get the books from the server api
   - [] create an env file where store the api server url

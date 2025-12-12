@@ -8,7 +8,7 @@ export default function DefaultLayout() {
   return (
     <>
       <Header />
-      <main className="vh-100">
+      <main className="">
         <Outlet />
       </main>
       <Footer />

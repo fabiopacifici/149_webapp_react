@@ -39,7 +39,7 @@ export default function Footer() {
 
   return (
 
-    <footer>
+    <footer className="py-5 bg-light mt-5">
 
       <div className="container">
         <div className="row row-cols-1 row-cols-sm-2 row-cols-lg-3">
