@@ -13,6 +13,11 @@ export default function Header() {
       id: 2,
       text: 'Contacts',
       link: '/contacts'
+    },
+    {
+      id: 3,
+      text: 'Admin',
+      link: '/admin'
     }
   ]
 

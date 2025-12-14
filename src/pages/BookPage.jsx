@@ -2,6 +2,7 @@ import axios from "axios";
 import { useEffect, useState } from "react";
 import { useParams } from "react-router-dom";
 import BookReviewList from "../components/BookReviewList";
+import BookReviewForm from "../components/BookReviewForm";
 
 export default function BookPage() {
 
@@ -41,10 +42,14 @@ export default function BookPage() {
         </div>
       </div>
 
+      <hr />
+
+      <BookReviewForm />
 
       <hr />
+
       <BookReviewList reviews={book?.reviews} />
-  
+
     </div>
   )
 }
