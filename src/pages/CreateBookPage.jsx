@@ -63,11 +63,11 @@ export default function CreateBookPage() {
       <div className="container">
 
         <form onSubmit={handleFormSubmit} encType="multipart/form-data">
-          <div class="mb-3">
-            <label for="title" class="form-label">Title</label>
+          <div className="mb-3">
+            <label htmlFor="title" className="form-label">Title</label>
             <input
               type="text"
-              class="form-control"
+              className="form-control"
               name="title"
               id="title"
               aria-describedby="titleHelper"
@@ -75,13 +75,13 @@ export default function CreateBookPage() {
               value={formData.title}
               onChange={(e) => setFormData({ ...formData, title: e.target.value })}
             />
-            <small id="titleHelper" class="form-text text-muted">Add the book's title above</small>
+            <small id="titleHelper" className="form-text text-muted">Add the book's title above</small>
           </div>
-          <div class="mb-3">
-            <label for="author" class="form-label">Author</label>
+          <div className="mb-3">
+            <label htmlFor="author" className="form-label">Author</label>
             <input
               type="text"
-              class="form-control"
+              className="form-control"
               name="author"
               id="author"
               aria-describedby="authorHelper"
@@ -89,25 +89,25 @@ export default function CreateBookPage() {
               value={formData.author}
               onChange={(e) => setFormData({ ...formData, author: e.target.value })}
             />
-            <small id="authorHelper" class="form-text text-muted">Add the book's author above</small>
+            <small id="authorHelper" className="form-text text-muted">Add the book's author above</small>
           </div>
-          <div class="mb-3">
-            <label for="image" class="form-label">Choose Image</label>
+          <div className="mb-3">
+            <label htmlFor="image" className="form-label">Choose Image</label>
             <input
               type="file"
-              class="form-control"
+              className="form-control"
               name="image"
               id="image"
               placeholder=""
               aria-describedby="imageHelper"
               onChange={(e) => setFormData({ ...formData, image: e.target.files[0] })}
             />
-            <div id="imageHelper" class="form-text">Upload the book's image</div>
+            <div id="imageHelper" className="form-text">Upload the book's image</div>
           </div>
-          <div class="mb-3">
-            <label for="plot" class="form-label">Plot</label>
+          <div className="mb-3">
+            <label htmlFor="plot" className="form-label">Plot</label>
             <textarea
-              class="form-control"
+              className="form-control"
               name="plot" id="plot"
               rows="5"
               placeholder="lorem ipsum dolor"
@@ -119,7 +119,7 @@ export default function CreateBookPage() {
 
           <button
             type="submit"
-            class="btn btn-primary">
+            className="btn btn-primary">
             <i className="bi bi-floppy"></i> Save
           </button>
 

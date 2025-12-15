@@ -38,10 +38,10 @@ export default function AdminDashboard() {
 
       <div className="container">
 
-        <div class="table-responsive">
+        <div className="table-responsive">
           <table
-            class="table table-striped table-hover table-borderless table-light align-middle">
-            <thead class="table-light">
+            className="table table-striped table-hover table-borderless table-light align-middle">
+            <thead className="table-light">
 
               <tr>
                 <th>ID</th>
@@ -51,10 +51,10 @@ export default function AdminDashboard() {
                 <th>ACTIONS</th>
               </tr>
             </thead>
-            <tbody class="table-group-divider">
+            <tbody className="table-group-divider">
               {books.map(book =>
 
-                <tr class="">
+                <tr className="">
                   <td scope="row">{book.id}</td>
                   <td>
                     <img width={60} src={book.image} alt="" />

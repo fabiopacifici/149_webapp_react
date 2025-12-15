@@ -44,7 +44,7 @@ export default function BookPage() {
 
       <hr />
 
-      <BookReviewForm />
+      <BookReviewForm bookId={id} />
 
       <hr />
 
